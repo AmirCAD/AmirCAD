@@ -13,7 +13,7 @@ These are study projects. Nothing here is approved for construction.
 
 ## Team projects
 
-Made together with [@ilyasidk](https://github.com/ilyasidk):
+Made together with [@ilyasidk](https://github.com/ilyasidk). We both worked on the same parts; in the ISSAI project I also did the 3D modelling.
 
 | Repository | What it is |
 |---|---|
